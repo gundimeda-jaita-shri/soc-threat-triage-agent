@@ -2,7 +2,7 @@
 gatherUsageStats = false
 
 [server]
-headless = true
+headless = false
 maxUploadSize = 25
 enableXsrfProtection = true
 
