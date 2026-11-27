@@ -16,7 +16,7 @@ SAMPLE_ALERTS: List[Dict[str, str]] = [
     {
         "id": "INC-2026-1042",
         "label": "Exploitation — Public Web Server RCE via CVE-2021-44228",
-        "category": "Exploitation",
+        "category": "Vulnerability_Exploit",
         "log_text": (
             "WAF & IDS Perimeter Alert on DMZ-WEB-02: Inbound JNDI LDAP lookup string detected in User-Agent header "
             "attempting remote code execution exploiting CVE-2021-44228 from source IP 91[.]241[.]19[.]84. "
@@ -26,7 +26,7 @@ SAMPLE_ALERTS: List[Dict[str, str]] = [
     {
         "id": "INC-2026-1043",
         "label": "Credential Access — LSASS Memory Dump & Kerberoasting",
-        "category": "Credential_Access",
+        "category": "Credential_Harvesting",
         "log_text": (
             "Sysmon Event ID 10 on WKSTN-EXEC-14: Unsigned binary rundll32.exe accessed lsass.exe with "
             "PROCESS_VM_READ (0x1010) rights to dump NTLM hashes (MD5: 5d41402abc4b2a76b9719d911017c592). "
@@ -35,12 +35,12 @@ SAMPLE_ALERTS: List[Dict[str, str]] = [
     },
     {
         "id": "INC-2026-1044",
-        "label": "Data Exfiltration — High-Volume Cloud Staging Archive",
-        "category": "Data_Exfiltration",
+        "label": "Command & Control — DNS TXT Tunneling & Outbound Beacon",
+        "category": "Command_and_Control",
         "log_text": (
-            "DLP & Proxy Alert on SRV-DB-03: Rclone CLI utility compressed 14.8 GB of finance SQL backups into "
-            "encrypted 7z archives and initiated sustained outbound TLS transfer to unauthorized storage endpoint "
-            "hxxps://s3-mirror-drop[.]org/upload/batch09 (IP: 198[.]51[.]100[.]77)."
+            "DLP & Proxy Alert on SRV-DB-03: Anomalous high-entropy DNS TXT tunneling queries and "
+            "periodic HTTPS C2 beaconing detected toward external server 198[.]51[.]100[.]77 "
+            "(hxxps://cdn-telemetry-sync[.]org/beacon)."
         ),
     },
     {
