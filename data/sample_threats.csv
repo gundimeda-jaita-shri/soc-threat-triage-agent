@@ -1,0 +1,241 @@
+alert_id,category,severity,log_text
+SOC-1046,Credential_Harvesting,High,[Alert-101] LSASS memory dump attempt detected using rundll32.exe and comsvcs.dll MiniDump function.
+SOC-1114,Phishing,Low,[Alert-103] Bulk unsolicited marketing message containing tracking pixel quarantined by mail gateway.
+SOC-1010,Command_and_Control,High,[Alert-100] Encoded base64 payload retrieved from hxxp://dropper-cdn[.]top/stage2.ps1 via living-off-the-land binary certutil.exe.
+SOC-1086,Benign_Operational,Low,[Alert-102] Scheduled vulnerability scanner Nessus authorized sweep completed across internal subnet 10.10.0.0/16.
+SOC-1106,Credential_Harvesting,High,[Alert-103] LSASS memory dump attempt detected using rundll32.exe and comsvcs.dll MiniDump function.
+SOC-1198,Credential_Harvesting,Medium,[Alert-106] Multiple failed LDAP bind attempts across 45 domain accounts indicating password spraying attack.
+SOC-1210,Benign_Operational,Low,[Alert-106] Monitoring agent heartbeat check returned HTTP 200 OK from internal health endpoint.
+SOC-1133,Vulnerability_Exploit,High,[Alert-104] SQL injection union select sequence observed in web application firewall logs targeting authentication endpoint.
+SOC-1232,Phishing,Medium,[Alert-107] User reported credential harvesting link hxxps://sso-portal-verify[.]biz/login mimicking corporate identity provider.
+SOC-1045,Vulnerability_Exploit,High,[Alert-101] Buffer overflow shellcode pattern identified in incoming SMBv1 traffic from external scanner.
+SOC-1127,Command_and_Control,High,[Alert-104] DNS tunneling detected with high-entropy subdomain queries directed toward ns1.c2-relay-node.xyz.
+SOC-1194,Vulnerability_Exploit,Medium,[Alert-106] Directory traversal attempt using encoded path sequences against legacy internal portal.
+SOC-1030,Benign_Operational,Low,[Alert-100] Monitoring agent heartbeat check returned HTTP 200 OK from internal health endpoint.
+SOC-1079,Credential_Harvesting,High,[Alert-102] Unauthorized export of NTDS.dit Active Directory database file initiated on domain controller.
+SOC-1116,Benign_Operational,Low,[Alert-103] Scheduled vulnerability scanner Nessus authorized sweep completed across internal subnet 10.10.0.0/16.
+SOC-1141,Phishing,Medium,[Alert-104] Inbound email with macro-enabled attachment Invoice_2026.xlsm attempting to spawn cmd.exe upon opening.
+SOC-1022,Phishing,Medium,[Alert-100] User reported credential harvesting link hxxps://sso-portal-verify[.]biz/login mimicking corporate identity provider.
+SOC-1124,Ransomware,High,[Alert-104] Outbound SMB lateral movement detected from compromised host 10.24.18.92 preceding automated backup service termination.
+SOC-1191,Vulnerability_Exploit,High,[Alert-106] Inbound HTTP POST request containing JNDI lookup payload targeting Apache Log4j vulnerability CVE-2021-44228.
+SOC-1207,Benign_Operational,Low,[Alert-106] Routine Windows Update service downloaded signed cumulative patch from official Microsoft CDN.
+SOC-1156,Command_and_Control,High,[Alert-105] Periodic HTTPS beaconing every 60 seconds to uncategorized external host 185.220.101.42 over non-standard port 8443.
+SOC-1177,Benign_Operational,Low,[Alert-105] Routine Windows Update service downloaded signed cumulative patch from official Microsoft CDN.
+SOC-1067,Command_and_Control,High,[Alert-102] DNS tunneling detected with high-entropy subdomain queries directed toward ns1.c2-relay-node.xyz.
+SOC-1123,Ransomware,High,[Alert-104] Endpoint detection alert: unauthorized modification of boot configuration data and mass file renaming on finance workstation.
+SOC-1150,Benign_Operational,Low,[Alert-104] Monitoring agent heartbeat check returned HTTP 200 OK from internal health endpoint.
+SOC-1223,Vulnerability_Exploit,High,[Alert-107] SQL injection union select sequence observed in web application firewall logs targeting authentication endpoint.
+SOC-1085,Phishing,Medium,[Alert-102] HTML smuggling attachment detected delivering password-protected ZIP archive to human resources mailbox.
+SOC-1229,Credential_Harvesting,High,[Alert-107] Unauthorized export of NTDS.dit Active Directory database file initiated on domain controller.
+SOC-1203,Phishing,Medium,[Alert-106] SPF and DMARC authentication failure on executive impersonation email requesting urgent wire transfer.
+SOC-1120,Benign_Operational,Low,[Alert-103] Monitoring agent heartbeat check returned HTTP 200 OK from internal health endpoint.
+SOC-1163,Vulnerability_Exploit,High,[Alert-105] SQL injection union select sequence observed in web application firewall logs targeting authentication endpoint.
+SOC-1062,Ransomware,High,[Alert-102] Suspicious PowerShell execution spawning cipher.exe and dropping ransom note README_RESTORE.txt across file server.
+SOC-1074,Vulnerability_Exploit,Medium,[Alert-102] Directory traversal attempt using encoded path sequences against legacy internal portal.
+SOC-1234,Phishing,Low,[Alert-107] Bulk unsolicited marketing message containing tracking pixel quarantined by mail gateway.
+SOC-1013,Vulnerability_Exploit,High,[Alert-100] SQL injection union select sequence observed in web application firewall logs targeting authentication endpoint.
+SOC-1240,Benign_Operational,Low,[Alert-107] Monitoring agent heartbeat check returned HTTP 200 OK from internal health endpoint.
+SOC-1101,Vulnerability_Exploit,High,[Alert-103] Inbound HTTP POST request containing JNDI lookup payload targeting Apache Log4j vulnerability CVE-2021-44228.
+SOC-1028,Benign_Operational,Low,[Alert-100] Automated nightly database backup job transferred encrypted snapshot to internal storage array.
+SOC-1202,Phishing,Medium,[Alert-106] User reported credential harvesting link hxxps://sso-portal-verify[.]biz/login mimicking corporate identity provider.
+SOC-1110,Credential_Harvesting,Medium,[Alert-103] Browser credential store sqlite database accessed by unsigned binary in user AppData directory.
+SOC-1139,Credential_Harvesting,High,[Alert-104] Unauthorized export of NTDS.dit Active Directory database file initiated on domain controller.
+SOC-1011,Vulnerability_Exploit,High,[Alert-100] Inbound HTTP POST request containing JNDI lookup payload targeting Apache Log4j vulnerability CVE-2021-44228.
+SOC-1219,Command_and_Control,Medium,[Alert-107] Anomalous outbound SSH session initiated from internal database server to external IP 203.0.113.88.
+SOC-1031,Ransomware,High,[Alert-101] Volume shadow copies deleted via vssadmin.exe followed by rapid encryption of shared network drives with .locked extension.
+SOC-1043,Vulnerability_Exploit,High,[Alert-101] SQL injection union select sequence observed in web application firewall logs targeting authentication endpoint.
+SOC-1215,Ransomware,High,[Alert-107] Process hollowing observed in lsass.exe followed by encrypted archive staging and Tor proxy initialization.
+SOC-1104,Vulnerability_Exploit,Medium,[Alert-103] Directory traversal attempt using encoded path sequences against legacy internal portal.
+SOC-1090,Benign_Operational,Low,[Alert-102] Monitoring agent heartbeat check returned HTTP 200 OK from internal health endpoint.
+SOC-1005,Ransomware,High,[Alert-100] Process hollowing observed in lsass.exe followed by encrypted archive staging and Tor proxy initialization.
+SOC-1183,Ransomware,High,[Alert-106] Endpoint detection alert: unauthorized modification of boot configuration data and mass file renaming on finance workstation.
+SOC-1121,Ransomware,High,[Alert-104] Volume shadow copies deleted via vssadmin.exe followed by rapid encryption of shared network drives with .locked extension.
+SOC-1053,Phishing,Medium,[Alert-101] SPF and DMARC authentication failure on executive impersonation email requesting urgent wire transfer.
+SOC-1006,Command_and_Control,High,[Alert-100] Periodic HTTPS beaconing every 60 seconds to uncategorized external host 185.220.101.42 over non-standard port 8443.
+SOC-1132,Vulnerability_Exploit,High,[Alert-104] Unauthenticated remote code execution attempt detected against perimeter VPN appliance matching CVE-2024-3400.
+SOC-1061,Ransomware,High,[Alert-102] Volume shadow copies deleted via vssadmin.exe followed by rapid encryption of shared network drives with .locked extension.
+SOC-1004,Ransomware,High,[Alert-100] Outbound SMB lateral movement detected from compromised host 10.24.18.92 preceding automated backup service termination.
+SOC-1016,Credential_Harvesting,High,[Alert-100] LSASS memory dump attempt detected using rundll32.exe and comsvcs.dll MiniDump function.
+SOC-1073,Vulnerability_Exploit,High,[Alert-102] SQL injection union select sequence observed in web application firewall logs targeting authentication endpoint.
+SOC-1122,Ransomware,High,[Alert-104] Suspicious PowerShell execution spawning cipher.exe and dropping ransom note README_RESTORE.txt across file server.
+SOC-1158,Command_and_Control,High,[Alert-105] Cobalt Strike beacon signature matched in memory of svchost.exe communicating with http://198.51.100.77/update.bin.
+SOC-1147,Benign_Operational,Low,[Alert-104] Routine Windows Update service downloaded signed cumulative patch from official Microsoft CDN.
+SOC-1193,Vulnerability_Exploit,High,[Alert-106] SQL injection union select sequence observed in web application firewall logs targeting authentication endpoint.
+SOC-1100,Command_and_Control,High,[Alert-103] Encoded base64 payload retrieved from hxxp://dropper-cdn[.]top/stage2.ps1 via living-off-the-land binary certutil.exe.
+SOC-1204,Phishing,Low,[Alert-106] Bulk unsolicited marketing message containing tracking pixel quarantined by mail gateway.
+SOC-1003,Ransomware,High,[Alert-100] Endpoint detection alert: unauthorized modification of boot configuration data and mass file renaming on finance workstation.
+SOC-1153,Ransomware,High,[Alert-105] Endpoint detection alert: unauthorized modification of boot configuration data and mass file renaming on finance workstation.
+SOC-1226,Credential_Harvesting,High,[Alert-107] LSASS memory dump attempt detected using rundll32.exe and comsvcs.dll MiniDump function.
+SOC-1082,Phishing,Medium,[Alert-102] User reported credential harvesting link hxxps://sso-portal-verify[.]biz/login mimicking corporate identity provider.
+SOC-1099,Command_and_Control,Medium,[Alert-103] Anomalous outbound SSH session initiated from internal database server to external IP 203.0.113.88.
+SOC-1149,Benign_Operational,Low,[Alert-104] Administrator executed standard gpupdate /force command during scheduled maintenance window.
+SOC-1146,Benign_Operational,Low,[Alert-104] Scheduled vulnerability scanner Nessus authorized sweep completed across internal subnet 10.10.0.0/16.
+SOC-1048,Credential_Harvesting,Medium,[Alert-101] Multiple failed LDAP bind attempts across 45 domain accounts indicating password spraying attack.
+SOC-1113,Phishing,Medium,[Alert-103] SPF and DMARC authentication failure on executive impersonation email requesting urgent wire transfer.
+SOC-1166,Credential_Harvesting,High,[Alert-105] LSASS memory dump attempt detected using rundll32.exe and comsvcs.dll MiniDump function.
+SOC-1078,Credential_Harvesting,Medium,[Alert-102] Multiple failed LDAP bind attempts across 45 domain accounts indicating password spraying attack.
+SOC-1039,Command_and_Control,Medium,[Alert-101] Anomalous outbound SSH session initiated from internal database server to external IP 203.0.113.88.
+SOC-1014,Vulnerability_Exploit,Medium,[Alert-100] Directory traversal attempt using encoded path sequences against legacy internal portal.
+SOC-1080,Credential_Harvesting,Medium,[Alert-102] Browser credential store sqlite database accessed by unsigned binary in user AppData directory.
+SOC-1227,Credential_Harvesting,High,[Alert-107] Kerberoasting activity identified: spike in TGS service ticket requests with RC4 encryption from single user account.
+SOC-1065,Ransomware,High,[Alert-102] Process hollowing observed in lsass.exe followed by encrypted archive staging and Tor proxy initialization.
+SOC-1034,Ransomware,High,[Alert-101] Outbound SMB lateral movement detected from compromised host 10.24.18.92 preceding automated backup service termination.
+SOC-1001,Ransomware,High,[Alert-100] Volume shadow copies deleted via vssadmin.exe followed by rapid encryption of shared network drives with .locked extension.
+SOC-1216,Command_and_Control,High,[Alert-107] Periodic HTTPS beaconing every 60 seconds to uncategorized external host 185.220.101.42 over non-standard port 8443.
+SOC-1201,Phishing,Medium,[Alert-106] Inbound email with macro-enabled attachment Invoice_2026.xlsm attempting to spawn cmd.exe upon opening.
+SOC-1197,Credential_Harvesting,High,[Alert-106] Kerberoasting activity identified: spike in TGS service ticket requests with RC4 encryption from single user account.
+SOC-1038,Command_and_Control,High,[Alert-101] Cobalt Strike beacon signature matched in memory of svchost.exe communicating with http://198.51.100.77/update.bin.
+SOC-1162,Vulnerability_Exploit,High,[Alert-105] Unauthenticated remote code execution attempt detected against perimeter VPN appliance matching CVE-2024-3400.
+SOC-1188,Command_and_Control,High,[Alert-106] Cobalt Strike beacon signature matched in memory of svchost.exe communicating with http://198.51.100.77/update.bin.
+SOC-1083,Phishing,Medium,[Alert-102] SPF and DMARC authentication failure on executive impersonation email requesting urgent wire transfer.
+SOC-1035,Ransomware,High,[Alert-101] Process hollowing observed in lsass.exe followed by encrypted archive staging and Tor proxy initialization.
+SOC-1211,Ransomware,High,[Alert-107] Volume shadow copies deleted via vssadmin.exe followed by rapid encryption of shared network drives with .locked extension.
+SOC-1160,Command_and_Control,High,[Alert-105] Encoded base64 payload retrieved from hxxp://dropper-cdn[.]top/stage2.ps1 via living-off-the-land binary certutil.exe.
+SOC-1112,Phishing,Medium,[Alert-103] User reported credential harvesting link hxxps://sso-portal-verify[.]biz/login mimicking corporate identity provider.
+SOC-1176,Benign_Operational,Low,[Alert-105] Scheduled vulnerability scanner Nessus authorized sweep completed across internal subnet 10.10.0.0/16.
+SOC-1107,Credential_Harvesting,High,[Alert-103] Kerberoasting activity identified: spike in TGS service ticket requests with RC4 encryption from single user account.
+SOC-1205,Phishing,Medium,[Alert-106] HTML smuggling attachment detected delivering password-protected ZIP archive to human resources mailbox.
+SOC-1236,Benign_Operational,Low,[Alert-107] Scheduled vulnerability scanner Nessus authorized sweep completed across internal subnet 10.10.0.0/16.
+SOC-1033,Ransomware,High,[Alert-101] Endpoint detection alert: unauthorized modification of boot configuration data and mass file renaming on finance workstation.
+SOC-1135,Vulnerability_Exploit,High,[Alert-104] Buffer overflow shellcode pattern identified in incoming SMBv1 traffic from external scanner.
+SOC-1213,Ransomware,High,[Alert-107] Endpoint detection alert: unauthorized modification of boot configuration data and mass file renaming on finance workstation.
+SOC-1105,Vulnerability_Exploit,High,[Alert-103] Buffer overflow shellcode pattern identified in incoming SMBv1 traffic from external scanner.
+SOC-1049,Credential_Harvesting,High,[Alert-101] Unauthorized export of NTDS.dit Active Directory database file initiated on domain controller.
+SOC-1230,Credential_Harvesting,Medium,[Alert-107] Browser credential store sqlite database accessed by unsigned binary in user AppData directory.
+SOC-1175,Phishing,Medium,[Alert-105] HTML smuggling attachment detected delivering password-protected ZIP archive to human resources mailbox.
+SOC-1077,Credential_Harvesting,High,[Alert-102] Kerberoasting activity identified: spike in TGS service ticket requests with RC4 encryption from single user account.
+SOC-1125,Ransomware,High,[Alert-104] Process hollowing observed in lsass.exe followed by encrypted archive staging and Tor proxy initialization.
+SOC-1200,Credential_Harvesting,Medium,[Alert-106] Browser credential store sqlite database accessed by unsigned binary in user AppData directory.
+SOC-1134,Vulnerability_Exploit,Medium,[Alert-104] Directory traversal attempt using encoded path sequences against legacy internal portal.
+SOC-1168,Credential_Harvesting,Medium,[Alert-105] Multiple failed LDAP bind attempts across 45 domain accounts indicating password spraying attack.
+SOC-1154,Ransomware,High,[Alert-105] Outbound SMB lateral movement detected from compromised host 10.24.18.92 preceding automated backup service termination.
+SOC-1020,Credential_Harvesting,Medium,[Alert-100] Browser credential store sqlite database accessed by unsigned binary in user AppData directory.
+SOC-1145,Phishing,Medium,[Alert-104] HTML smuggling attachment detected delivering password-protected ZIP archive to human resources mailbox.
+SOC-1111,Phishing,Medium,[Alert-103] Inbound email with macro-enabled attachment Invoice_2026.xlsm attempting to spawn cmd.exe upon opening.
+SOC-1217,Command_and_Control,High,[Alert-107] DNS tunneling detected with high-entropy subdomain queries directed toward ns1.c2-relay-node.xyz.
+SOC-1182,Ransomware,High,[Alert-106] Suspicious PowerShell execution spawning cipher.exe and dropping ransom note README_RESTORE.txt across file server.
+SOC-1172,Phishing,Medium,[Alert-105] User reported credential harvesting link hxxps://sso-portal-verify[.]biz/login mimicking corporate identity provider.
+SOC-1129,Command_and_Control,Medium,[Alert-104] Anomalous outbound SSH session initiated from internal database server to external IP 203.0.113.88.
+SOC-1066,Command_and_Control,High,[Alert-102] Periodic HTTPS beaconing every 60 seconds to uncategorized external host 185.220.101.42 over non-standard port 8443.
+SOC-1173,Phishing,Medium,[Alert-105] SPF and DMARC authentication failure on executive impersonation email requesting urgent wire transfer.
+SOC-1239,Benign_Operational,Low,[Alert-107] Administrator executed standard gpupdate /force command during scheduled maintenance window.
+SOC-1047,Credential_Harvesting,High,[Alert-101] Kerberoasting activity identified: spike in TGS service ticket requests with RC4 encryption from single user account.
+SOC-1052,Phishing,Medium,[Alert-101] User reported credential harvesting link hxxps://sso-portal-verify[.]biz/login mimicking corporate identity provider.
+SOC-1126,Command_and_Control,High,[Alert-104] Periodic HTTPS beaconing every 60 seconds to uncategorized external host 185.220.101.42 over non-standard port 8443.
+SOC-1208,Benign_Operational,Low,[Alert-106] Automated nightly database backup job transferred encrypted snapshot to internal storage array.
+SOC-1136,Credential_Harvesting,High,[Alert-104] LSASS memory dump attempt detected using rundll32.exe and comsvcs.dll MiniDump function.
+SOC-1169,Credential_Harvesting,High,[Alert-105] Unauthorized export of NTDS.dit Active Directory database file initiated on domain controller.
+SOC-1096,Command_and_Control,High,[Alert-103] Periodic HTTPS beaconing every 60 seconds to uncategorized external host 185.220.101.42 over non-standard port 8443.
+SOC-1131,Vulnerability_Exploit,High,[Alert-104] Inbound HTTP POST request containing JNDI lookup payload targeting Apache Log4j vulnerability CVE-2021-44228.
+SOC-1064,Ransomware,High,[Alert-102] Outbound SMB lateral movement detected from compromised host 10.24.18.92 preceding automated backup service termination.
+SOC-1233,Phishing,Medium,[Alert-107] SPF and DMARC authentication failure on executive impersonation email requesting urgent wire transfer.
+SOC-1187,Command_and_Control,High,[Alert-106] DNS tunneling detected with high-entropy subdomain queries directed toward ns1.c2-relay-node.xyz.
+SOC-1037,Command_and_Control,High,[Alert-101] DNS tunneling detected with high-entropy subdomain queries directed toward ns1.c2-relay-node.xyz.
+SOC-1185,Ransomware,High,[Alert-106] Process hollowing observed in lsass.exe followed by encrypted archive staging and Tor proxy initialization.
+SOC-1102,Vulnerability_Exploit,High,[Alert-103] Unauthenticated remote code execution attempt detected against perimeter VPN appliance matching CVE-2024-3400.
+SOC-1128,Command_and_Control,High,[Alert-104] Cobalt Strike beacon signature matched in memory of svchost.exe communicating with http://198.51.100.77/update.bin.
+SOC-1214,Ransomware,High,[Alert-107] Outbound SMB lateral movement detected from compromised host 10.24.18.92 preceding automated backup service termination.
+SOC-1212,Ransomware,High,[Alert-107] Suspicious PowerShell execution spawning cipher.exe and dropping ransom note README_RESTORE.txt across file server.
+SOC-1055,Phishing,Medium,[Alert-101] HTML smuggling attachment detected delivering password-protected ZIP archive to human resources mailbox.
+SOC-1017,Credential_Harvesting,High,[Alert-100] Kerberoasting activity identified: spike in TGS service ticket requests with RC4 encryption from single user account.
+SOC-1157,Command_and_Control,High,[Alert-105] DNS tunneling detected with high-entropy subdomain queries directed toward ns1.c2-relay-node.xyz.
+SOC-1103,Vulnerability_Exploit,High,[Alert-103] SQL injection union select sequence observed in web application firewall logs targeting authentication endpoint.
+SOC-1081,Phishing,Medium,[Alert-102] Inbound email with macro-enabled attachment Invoice_2026.xlsm attempting to spawn cmd.exe upon opening.
+SOC-1224,Vulnerability_Exploit,Medium,[Alert-107] Directory traversal attempt using encoded path sequences against legacy internal portal.
+SOC-1171,Phishing,Medium,[Alert-105] Inbound email with macro-enabled attachment Invoice_2026.xlsm attempting to spawn cmd.exe upon opening.
+SOC-1015,Vulnerability_Exploit,High,[Alert-100] Buffer overflow shellcode pattern identified in incoming SMBv1 traffic from external scanner.
+SOC-1084,Phishing,Low,[Alert-102] Bulk unsolicited marketing message containing tracking pixel quarantined by mail gateway.
+SOC-1209,Benign_Operational,Low,[Alert-106] Administrator executed standard gpupdate /force command during scheduled maintenance window.
+SOC-1143,Phishing,Medium,[Alert-104] SPF and DMARC authentication failure on executive impersonation email requesting urgent wire transfer.
+SOC-1070,Command_and_Control,High,[Alert-102] Encoded base64 payload retrieved from hxxp://dropper-cdn[.]top/stage2.ps1 via living-off-the-land binary certutil.exe.
+SOC-1165,Vulnerability_Exploit,High,[Alert-105] Buffer overflow shellcode pattern identified in incoming SMBv1 traffic from external scanner.
+SOC-1119,Benign_Operational,Low,[Alert-103] Administrator executed standard gpupdate /force command during scheduled maintenance window.
+SOC-1178,Benign_Operational,Low,[Alert-105] Automated nightly database backup job transferred encrypted snapshot to internal storage array.
+SOC-1235,Phishing,Medium,[Alert-107] HTML smuggling attachment detected delivering password-protected ZIP archive to human resources mailbox.
+SOC-1137,Credential_Harvesting,High,[Alert-104] Kerberoasting activity identified: spike in TGS service ticket requests with RC4 encryption from single user account.
+SOC-1044,Vulnerability_Exploit,Medium,[Alert-101] Directory traversal attempt using encoded path sequences against legacy internal portal.
+SOC-1019,Credential_Harvesting,High,[Alert-100] Unauthorized export of NTDS.dit Active Directory database file initiated on domain controller.
+SOC-1069,Command_and_Control,Medium,[Alert-102] Anomalous outbound SSH session initiated from internal database server to external IP 203.0.113.88.
+SOC-1054,Phishing,Low,[Alert-101] Bulk unsolicited marketing message containing tracking pixel quarantined by mail gateway.
+SOC-1091,Ransomware,High,[Alert-103] Volume shadow copies deleted via vssadmin.exe followed by rapid encryption of shared network drives with .locked extension.
+SOC-1095,Ransomware,High,[Alert-103] Process hollowing observed in lsass.exe followed by encrypted archive staging and Tor proxy initialization.
+SOC-1042,Vulnerability_Exploit,High,[Alert-101] Unauthenticated remote code execution attempt detected against perimeter VPN appliance matching CVE-2024-3400.
+SOC-1094,Ransomware,High,[Alert-103] Outbound SMB lateral movement detected from compromised host 10.24.18.92 preceding automated backup service termination.
+SOC-1117,Benign_Operational,Low,[Alert-103] Routine Windows Update service downloaded signed cumulative patch from official Microsoft CDN.
+SOC-1199,Credential_Harvesting,High,[Alert-106] Unauthorized export of NTDS.dit Active Directory database file initiated on domain controller.
+SOC-1192,Vulnerability_Exploit,High,[Alert-106] Unauthenticated remote code execution attempt detected against perimeter VPN appliance matching CVE-2024-3400.
+SOC-1026,Benign_Operational,Low,[Alert-100] Scheduled vulnerability scanner Nessus authorized sweep completed across internal subnet 10.10.0.0/16.
+SOC-1220,Command_and_Control,High,[Alert-107] Encoded base64 payload retrieved from hxxp://dropper-cdn[.]top/stage2.ps1 via living-off-the-land binary certutil.exe.
+SOC-1181,Ransomware,High,[Alert-106] Volume shadow copies deleted via vssadmin.exe followed by rapid encryption of shared network drives with .locked extension.
+SOC-1075,Vulnerability_Exploit,High,[Alert-102] Buffer overflow shellcode pattern identified in incoming SMBv1 traffic from external scanner.
+SOC-1059,Benign_Operational,Low,[Alert-101] Administrator executed standard gpupdate /force command during scheduled maintenance window.
+SOC-1170,Credential_Harvesting,Medium,[Alert-105] Browser credential store sqlite database accessed by unsigned binary in user AppData directory.
+SOC-1186,Command_and_Control,High,[Alert-106] Periodic HTTPS beaconing every 60 seconds to uncategorized external host 185.220.101.42 over non-standard port 8443.
+SOC-1018,Credential_Harvesting,Medium,[Alert-100] Multiple failed LDAP bind attempts across 45 domain accounts indicating password spraying attack.
+SOC-1050,Credential_Harvesting,Medium,[Alert-101] Browser credential store sqlite database accessed by unsigned binary in user AppData directory.
+SOC-1148,Benign_Operational,Low,[Alert-104] Automated nightly database backup job transferred encrypted snapshot to internal storage array.
+SOC-1093,Ransomware,High,[Alert-103] Endpoint detection alert: unauthorized modification of boot configuration data and mass file renaming on finance workstation.
+SOC-1159,Command_and_Control,Medium,[Alert-105] Anomalous outbound SSH session initiated from internal database server to external IP 203.0.113.88.
+SOC-1161,Vulnerability_Exploit,High,[Alert-105] Inbound HTTP POST request containing JNDI lookup payload targeting Apache Log4j vulnerability CVE-2021-44228.
+SOC-1076,Credential_Harvesting,High,[Alert-102] LSASS memory dump attempt detected using rundll32.exe and comsvcs.dll MiniDump function.
+SOC-1142,Phishing,Medium,[Alert-104] User reported credential harvesting link hxxps://sso-portal-verify[.]biz/login mimicking corporate identity provider.
+SOC-1021,Phishing,Medium,[Alert-100] Inbound email with macro-enabled attachment Invoice_2026.xlsm attempting to spawn cmd.exe upon opening.
+SOC-1097,Command_and_Control,High,[Alert-103] DNS tunneling detected with high-entropy subdomain queries directed toward ns1.c2-relay-node.xyz.
+SOC-1032,Ransomware,High,[Alert-101] Suspicious PowerShell execution spawning cipher.exe and dropping ransom note README_RESTORE.txt across file server.
+SOC-1138,Credential_Harvesting,Medium,[Alert-104] Multiple failed LDAP bind attempts across 45 domain accounts indicating password spraying attack.
+SOC-1118,Benign_Operational,Low,[Alert-103] Automated nightly database backup job transferred encrypted snapshot to internal storage array.
+SOC-1012,Vulnerability_Exploit,High,[Alert-100] Unauthenticated remote code execution attempt detected against perimeter VPN appliance matching CVE-2024-3400.
+SOC-1068,Command_and_Control,High,[Alert-102] Cobalt Strike beacon signature matched in memory of svchost.exe communicating with http://198.51.100.77/update.bin.
+SOC-1218,Command_and_Control,High,[Alert-107] Cobalt Strike beacon signature matched in memory of svchost.exe communicating with http://198.51.100.77/update.bin.
+SOC-1089,Benign_Operational,Low,[Alert-102] Administrator executed standard gpupdate /force command during scheduled maintenance window.
+SOC-1092,Ransomware,High,[Alert-103] Suspicious PowerShell execution spawning cipher.exe and dropping ransom note README_RESTORE.txt across file server.
+SOC-1025,Phishing,Medium,[Alert-100] HTML smuggling attachment detected delivering password-protected ZIP archive to human resources mailbox.
+SOC-1098,Command_and_Control,High,[Alert-103] Cobalt Strike beacon signature matched in memory of svchost.exe communicating with http://198.51.100.77/update.bin.
+SOC-1222,Vulnerability_Exploit,High,[Alert-107] Unauthenticated remote code execution attempt detected against perimeter VPN appliance matching CVE-2024-3400.
+SOC-1231,Phishing,Medium,[Alert-107] Inbound email with macro-enabled attachment Invoice_2026.xlsm attempting to spawn cmd.exe upon opening.
+SOC-1087,Benign_Operational,Low,[Alert-102] Routine Windows Update service downloaded signed cumulative patch from official Microsoft CDN.
+SOC-1196,Credential_Harvesting,High,[Alert-106] LSASS memory dump attempt detected using rundll32.exe and comsvcs.dll MiniDump function.
+SOC-1221,Vulnerability_Exploit,High,[Alert-107] Inbound HTTP POST request containing JNDI lookup payload targeting Apache Log4j vulnerability CVE-2021-44228.
+SOC-1040,Command_and_Control,High,[Alert-101] Encoded base64 payload retrieved from hxxp://dropper-cdn[.]top/stage2.ps1 via living-off-the-land binary certutil.exe.
+SOC-1206,Benign_Operational,Low,[Alert-106] Scheduled vulnerability scanner Nessus authorized sweep completed across internal subnet 10.10.0.0/16.
+SOC-1088,Benign_Operational,Low,[Alert-102] Automated nightly database backup job transferred encrypted snapshot to internal storage array.
+SOC-1225,Vulnerability_Exploit,High,[Alert-107] Buffer overflow shellcode pattern identified in incoming SMBv1 traffic from external scanner.
+SOC-1179,Benign_Operational,Low,[Alert-105] Administrator executed standard gpupdate /force command during scheduled maintenance window.
+SOC-1041,Vulnerability_Exploit,High,[Alert-101] Inbound HTTP POST request containing JNDI lookup payload targeting Apache Log4j vulnerability CVE-2021-44228.
+SOC-1195,Vulnerability_Exploit,High,[Alert-106] Buffer overflow shellcode pattern identified in incoming SMBv1 traffic from external scanner.
+SOC-1002,Ransomware,High,[Alert-100] Suspicious PowerShell execution spawning cipher.exe and dropping ransom note README_RESTORE.txt across file server.
+SOC-1072,Vulnerability_Exploit,High,[Alert-102] Unauthenticated remote code execution attempt detected against perimeter VPN appliance matching CVE-2024-3400.
+SOC-1151,Ransomware,High,[Alert-105] Volume shadow copies deleted via vssadmin.exe followed by rapid encryption of shared network drives with .locked extension.
+SOC-1115,Phishing,Medium,[Alert-103] HTML smuggling attachment detected delivering password-protected ZIP archive to human resources mailbox.
+SOC-1057,Benign_Operational,Low,[Alert-101] Routine Windows Update service downloaded signed cumulative patch from official Microsoft CDN.
+SOC-1108,Credential_Harvesting,Medium,[Alert-103] Multiple failed LDAP bind attempts across 45 domain accounts indicating password spraying attack.
+SOC-1228,Credential_Harvesting,Medium,[Alert-107] Multiple failed LDAP bind attempts across 45 domain accounts indicating password spraying attack.
+SOC-1180,Benign_Operational,Low,[Alert-105] Monitoring agent heartbeat check returned HTTP 200 OK from internal health endpoint.
+SOC-1167,Credential_Harvesting,High,[Alert-105] Kerberoasting activity identified: spike in TGS service ticket requests with RC4 encryption from single user account.
+SOC-1184,Ransomware,High,[Alert-106] Outbound SMB lateral movement detected from compromised host 10.24.18.92 preceding automated backup service termination.
+SOC-1051,Phishing,Medium,[Alert-101] Inbound email with macro-enabled attachment Invoice_2026.xlsm attempting to spawn cmd.exe upon opening.
+SOC-1144,Phishing,Low,[Alert-104] Bulk unsolicited marketing message containing tracking pixel quarantined by mail gateway.
+SOC-1238,Benign_Operational,Low,[Alert-107] Automated nightly database backup job transferred encrypted snapshot to internal storage array.
+SOC-1155,Ransomware,High,[Alert-105] Process hollowing observed in lsass.exe followed by encrypted archive staging and Tor proxy initialization.
+SOC-1130,Command_and_Control,High,[Alert-104] Encoded base64 payload retrieved from hxxp://dropper-cdn[.]top/stage2.ps1 via living-off-the-land binary certutil.exe.
+SOC-1060,Benign_Operational,Low,[Alert-101] Monitoring agent heartbeat check returned HTTP 200 OK from internal health endpoint.
+SOC-1056,Benign_Operational,Low,[Alert-101] Scheduled vulnerability scanner Nessus authorized sweep completed across internal subnet 10.10.0.0/16.
+SOC-1024,Phishing,Low,[Alert-100] Bulk unsolicited marketing message containing tracking pixel quarantined by mail gateway.
+SOC-1008,Command_and_Control,High,[Alert-100] Cobalt Strike beacon signature matched in memory of svchost.exe communicating with http://198.51.100.77/update.bin.
+SOC-1009,Command_and_Control,Medium,[Alert-100] Anomalous outbound SSH session initiated from internal database server to external IP 203.0.113.88.
+SOC-1109,Credential_Harvesting,High,[Alert-103] Unauthorized export of NTDS.dit Active Directory database file initiated on domain controller.
+SOC-1152,Ransomware,High,[Alert-105] Suspicious PowerShell execution spawning cipher.exe and dropping ransom note README_RESTORE.txt across file server.
+SOC-1023,Phishing,Medium,[Alert-100] SPF and DMARC authentication failure on executive impersonation email requesting urgent wire transfer.
+SOC-1140,Credential_Harvesting,Medium,[Alert-104] Browser credential store sqlite database accessed by unsigned binary in user AppData directory.
+SOC-1237,Benign_Operational,Low,[Alert-107] Routine Windows Update service downloaded signed cumulative patch from official Microsoft CDN.
+SOC-1174,Phishing,Low,[Alert-105] Bulk unsolicited marketing message containing tracking pixel quarantined by mail gateway.
+SOC-1027,Benign_Operational,Low,[Alert-100] Routine Windows Update service downloaded signed cumulative patch from official Microsoft CDN.
+SOC-1189,Command_and_Control,Medium,[Alert-106] Anomalous outbound SSH session initiated from internal database server to external IP 203.0.113.88.
+SOC-1036,Command_and_Control,High,[Alert-101] Periodic HTTPS beaconing every 60 seconds to uncategorized external host 185.220.101.42 over non-standard port 8443.
+SOC-1058,Benign_Operational,Low,[Alert-101] Automated nightly database backup job transferred encrypted snapshot to internal storage array.
+SOC-1063,Ransomware,High,[Alert-102] Endpoint detection alert: unauthorized modification of boot configuration data and mass file renaming on finance workstation.
+SOC-1071,Vulnerability_Exploit,High,[Alert-102] Inbound HTTP POST request containing JNDI lookup payload targeting Apache Log4j vulnerability CVE-2021-44228.
+SOC-1190,Command_and_Control,High,[Alert-106] Encoded base64 payload retrieved from hxxp://dropper-cdn[.]top/stage2.ps1 via living-off-the-land binary certutil.exe.
+SOC-1007,Command_and_Control,High,[Alert-100] DNS tunneling detected with high-entropy subdomain queries directed toward ns1.c2-relay-node.xyz.
+SOC-1029,Benign_Operational,Low,[Alert-100] Administrator executed standard gpupdate /force command during scheduled maintenance window.
+SOC-1164,Vulnerability_Exploit,Medium,[Alert-105] Directory traversal attempt using encoded path sequences against legacy internal portal.
