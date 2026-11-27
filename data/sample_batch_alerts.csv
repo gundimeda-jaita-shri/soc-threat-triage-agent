@@ -1,5 +1,5 @@
 alert_id,log_text
-BATCH-2026-01,"EDR Critical Alert on HOST-FIN-11: vssadmin.exe delete shadows /all /quiet spawned by encoded PowerShell payload with outbound C2 to 185[.]220[.]101[.]42"
+BATCH-2026-01,"EDR Critical Alert on HOST-FIN-11: Process vssadmin.exe delete shadows /all /quiet spawned by encoded PowerShell payload followed by rapid file encryption (.locked) and ransom note README_DECRYPT.txt"
 BATCH-2026-02,"WAF Alert on DMZ-API-01: Inbound JNDI LDAP exploit payload targeting CVE-2021-44228 from 91[.]241[.]19[.]84 spawning reverse shell"
 BATCH-2026-03,"Sysmon Event 10 on WKSTN-HR-04: Unsigned rundll32.exe read lsass.exe memory to dump NTLM credentials (MD5: 5d41402abc4b2a76b9719d911017c592)"
 BATCH-2026-04,"Proxy Alert on SRV-APP-07: Periodic high-entropy DNS TXT tunneling and HTTPS C2 beacon to hxxps://cdn-telemetry-sync[.]org/beacon (198[.]51[.]100[.]77)"
