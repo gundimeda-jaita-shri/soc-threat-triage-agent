@@ -26,7 +26,7 @@ def test_synthesize_benign_fallback(monkeypatch):
     report = gemini_analyst.synthesize_triage_report("Scheduled Nessus scan", {}, ml_result, [])
 
     assert report["escalation_required"] is False
-    assert "benign" in report["executive_summary"].lower()
+    assert "routine system activity" in report["executive_summary"].lower()
 
 
 def test_synthesize_mocked_gemini_response(monkeypatch):
